@@ -1,4 +1,6 @@
-class SistemaEntrega implements GerenciamentoEntrega {
+package isp;
+
+public class SistemaEntrega implements GerenciamentoEntrega {
 
     @Override
     public void gerenciarEntrega() {

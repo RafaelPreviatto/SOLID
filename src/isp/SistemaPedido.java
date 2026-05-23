@@ -1,4 +1,6 @@
-class SistemaPedido implements GerenciamentoPedido {
+package isp;
+
+public class SistemaPedido implements GerenciamentoPedido {
 
     @Override
     public void gerenciarPedido() {

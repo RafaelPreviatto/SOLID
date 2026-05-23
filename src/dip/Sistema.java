@@ -1,4 +1,6 @@
-class Sistema {
+package dip;
+
+public class Sistema {
 
     private ServicoNotificacao servico;
 

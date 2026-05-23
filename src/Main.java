@@ -1,3 +1,20 @@
+import dip.*;
+import isp.SistemaEntrega;
+import isp.SistemaNotificacao;
+import isp.SistemaPedido;
+import isp.SistemaRelatorio;
+import lsp.Bebida;
+import lsp.Hamburguer;
+import lsp.Pizza;
+import lsp.Produto;
+import ocp.Pagamento;
+import ocp.PagamentoCartao;
+import ocp.PagamentoDinheiro;
+import ocp.PagamentoPix;
+import srp.Pedido;
+import srp.PedidoRepository;
+import srp.PedidoView;
+
 import java.util.Scanner;
 
 public class Main {

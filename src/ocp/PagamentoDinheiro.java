@@ -1,4 +1,6 @@
-class PagamentoDinheiro implements Pagamento {
+package ocp;
+
+public class PagamentoDinheiro implements Pagamento {
 
     @Override
     public void pagar(double valor) {

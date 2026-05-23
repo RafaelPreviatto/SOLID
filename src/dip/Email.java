@@ -1,4 +1,6 @@
-class Email implements ServicoNotificacao {
+package dip;
+
+public class Email implements ServicoNotificacao {
 
     @Override
     public void enviarMensagem(String mensagem) {

@@ -1,4 +1,6 @@
-class SMS implements ServicoNotificacao {
+package dip;
+
+public class SMS implements ServicoNotificacao {
 
     @Override
     public void enviarMensagem(String mensagem) {

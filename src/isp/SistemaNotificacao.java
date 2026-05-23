@@ -1,4 +1,6 @@
-class SistemaNotificacao implements Notificacao {
+package isp;
+
+public class SistemaNotificacao implements Notificacao {
 
     @Override
     public void enviarNotificacao() {

@@ -1,4 +1,6 @@
-class WhatsApp implements ServicoNotificacao {
+package dip;
+
+public class WhatsApp implements ServicoNotificacao {
 
     @Override
     public void enviarMensagem(String mensagem) {

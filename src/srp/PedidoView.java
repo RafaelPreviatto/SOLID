@@ -1,4 +1,6 @@
-class PedidoView {
+package srp;
+
+public class PedidoView {
 
     public void exibir(Pedido pedido) {
         System.out.println("Pedido Nº: " + pedido.getNumero());

@@ -1,0 +1,3 @@
+interface GerenciamentoPedido {
+    void gerenciarPedido();
+}

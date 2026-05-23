@@ -1,0 +1,3 @@
+interface GerenciamentoEntrega {
+    void gerenciarEntrega();
+}
